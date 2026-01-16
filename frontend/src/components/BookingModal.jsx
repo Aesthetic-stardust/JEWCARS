@@ -11,7 +11,7 @@ const BookingModal = ({ isOpen, onClose, carName }) => {
     return (
         <Modal isOpen={isOpen} onClose={onClose}>
             <div className="booking-modal">
-                <h2 style={{ marginBottom: '0.5rem' }}>Reserve Your <span className="text-gradient">{carName || 'Titan'}</span></h2>
+                <h2 style={{ marginBottom: '0.5rem' }}>Reserve Your <span className="text-gradient">{carName || 'JewCars'}</span></h2>
                 <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem' }}>Complete the form below to start your journey.</p>
 
                 <form onSubmit={handleSubmit}>

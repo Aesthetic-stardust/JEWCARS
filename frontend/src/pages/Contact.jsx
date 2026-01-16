@@ -14,7 +14,7 @@ const Contact = () => {
                         <h3 style={{ fontSize: '1.5rem', marginBottom: '1.5rem' }}>Contact Information</h3>
                         <div className="info-item" style={{ marginBottom: '1.5rem' }}>
                             <h4 style={{ color: 'var(--color-primary)', marginBottom: '0.5rem' }}>Headquarters</h4>
-                            <p style={{ color: 'var(--color-text-muted)' }}>123 Innovation Drive, Tech Valley, CA 94043</p>
+                            <p style={{ color: 'var(--color-text-muted)' }}>123 Jewel Lane, Sparkle City</p>
                         </div>
                         <div className="info-item" style={{ marginBottom: '1.5rem' }}>
                             <h4 style={{ color: 'var(--color-primary)', marginBottom: '0.5rem' }}>Phone</h4>
@@ -22,7 +22,7 @@ const Contact = () => {
                         </div>
                         <div className="info-item" style={{ marginBottom: '1.5rem' }}>
                             <h4 style={{ color: 'var(--color-primary)', marginBottom: '0.5rem' }}>Email</h4>
-                            <p style={{ color: 'var(--color-text-muted)' }}>concierge@titancars.com</p>
+                            <p style={{ color: 'var(--color-text-muted)' }}>concierge@jewcars.com</p>
                         </div>
                     </div>
 

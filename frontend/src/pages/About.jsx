@@ -5,13 +5,13 @@ const About = () => {
         <div className="page-container">
             <div className="container" style={{ paddingTop: '8rem', paddingBottom: '4rem' }}>
                 <div className="section-header">
-                    <h1 className="section-title">About <span className="text-gradient">Titan Cars</span></h1>
+                    <h1 className="section-title">About <span className="text-gradient">JewCars</span></h1>
                     <p className="section-subtitle">Forging the future of automotive excellence since 2025.</p>
                 </div>
 
                 <div className="about-content" style={{ maxWidth: '800px', margin: '0 auto' }}>
                     <p style={{ marginBottom: '2rem', fontSize: '1.1rem', color: 'var(--color-text-muted)' }}>
-                        At Titan Cars, we believe that a vehicle is more than just a mode of transportation.
+                        At JewCars, we believe that a vehicle is more than just a mode of transportation.
                         It is an extension of the driver's will, a statement of power, and a work of art.
                     </p>
                     <p style={{ marginBottom: '2rem', fontSize: '1.1rem', color: 'var(--color-text-muted)' }}>
@@ -39,7 +39,7 @@ const About = () => {
                         <h2 className="section-title" style={{ textAlign: 'center', marginBottom: '3rem' }}>Meet the <span className="text-gradient">Team</span></h2>
                         <div className="team-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '2rem' }}>
                             {[
-                                { name: "Alex Titan", role: "Founder & CEO", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000&auto=format&fit=crop" },
+                                { name: "Alex Jewel", role: "Founder & CEO", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000&auto=format&fit=crop" },
                                 { name: "Sarah Jenkins", role: "Head of Design", img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop" },
                                 { name: "Michael Chen", role: "Chief Engineer", img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=1000&auto=format&fit=crop" },
                                 { name: "Emily Davis", role: "Marketing Director", img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000&auto=format&fit=crop" }
@@ -63,7 +63,7 @@ const About = () => {
                                 style={{ border: 0 }}
                                 allowFullScreen=""
                                 loading="lazy"
-                                title="Titan Cars Location"
+                                title="JewCars Location"
                             ></iframe>
                         </div>
                         <p style={{ textAlign: 'center', marginTop: '1.5rem', color: 'var(--color-text-muted)' }}>

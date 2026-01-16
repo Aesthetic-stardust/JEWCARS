@@ -11,7 +11,7 @@ const translations = {
         theme: 'Theme',
         selectLanguage: 'Select Language',
         reserve: 'Reserve',
-        footer: '© 2025 Titan Cars'
+        footer: '© 2025 JewCars'
     },
     es: {
         home: 'Inicio',
@@ -21,7 +21,7 @@ const translations = {
         theme: 'Tema',
         selectLanguage: 'Seleccionar Idioma',
         reserve: 'Reservar',
-        footer: '© 2025 Titan Cars'
+        footer: '© 2025 JewCars'
     },
     it: {
         home: 'Home',
@@ -31,7 +31,7 @@ const translations = {
         theme: 'Tema',
         selectLanguage: 'Seleziona Lingua',
         reserve: 'Prenota',
-        footer: '© 2025 Titan Cars'
+        footer: '© 2025 JewCars'
     },
     fil: {
         home: 'Tahanan',
@@ -41,7 +41,7 @@ const translations = {
         theme: 'Tema',
         selectLanguage: 'Pumili ng Wika',
         reserve: 'Magpareserba',
-        footer: '© 2025 Titan Cars'
+        footer: '© 2025 JewCars'
     }
 };
 

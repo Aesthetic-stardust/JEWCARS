@@ -47,7 +47,7 @@ const Navbar = () => {
             <nav className={`navbar ${scrolled ? 'scrolled' : ''} ${!isHome ? 'solid' : ''}`}>
                 <div className="container navbar-content">
                     <Link to="/" className="logo">
-                        TITAN <span className="text-gradient">CARS</span>
+                        JEW <span className="text-gradient">CARS</span>
                     </Link>
 
                     <div className="nav-actions">
@@ -145,7 +145,7 @@ const Navbar = () => {
             </div>
 
             <SidePanel isOpen={isSidePanelOpen} onClose={() => setIsSidePanelOpen(false)} />
-            <BookingModal isOpen={showBooking} onClose={() => setShowBooking(false)} carName="Titan Experience" />
+            <BookingModal isOpen={showBooking} onClose={() => setShowBooking(false)} carName="JewCars Experience" />
         </>
     );
 };

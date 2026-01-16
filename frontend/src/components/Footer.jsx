@@ -6,7 +6,7 @@ const Footer = () => {
         <footer className="footer">
             <div className="container footer-content">
                 <div className="footer-brand">
-                    <h3>TITAN CARS</h3>
+                    <h3>JEW CARS</h3>
                     <p>Redefining the future of automotive excellence.</p>
                 </div>
                 <div className="footer-links">
@@ -29,7 +29,7 @@ const Footer = () => {
                 </div>
             </div>
             <div className="container footer-bottom">
-                <p>&copy; {new Date().getFullYear()} Titan Cars. All rights reserved.</p>
+                <p>&copy; {new Date().getFullYear()} JewCars. All rights reserved.</p>
             </div>
         </footer>
     );

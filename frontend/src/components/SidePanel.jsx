@@ -15,7 +15,7 @@ const SidePanel = ({ isOpen, onClose }) => {
                 <button className="close-btn" onClick={onClose}>&times;</button>
 
                 <div className="panel-header">
-                    <h2>TITAN <span className="text-gradient">CARS</span></h2>
+                    <h2>JEW <span className="text-gradient">CARS</span></h2>
                 </div>
 
                 <ul className="panel-links">

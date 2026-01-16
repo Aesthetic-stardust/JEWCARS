@@ -14,11 +14,11 @@ const Hero = () => {
             <div className="hero-overlay"></div>
             <div className="container hero-content">
                 <h1 className="hero-title">
-                    Experience the <br />
-                    <span className="text-gradient">Extraordinary</span>
+                    Drive the Gem of <br />
+                    <span className="text-gradient">Innovation</span>
                 </h1>
                 <p className="hero-subtitle">
-                    Titan Cars represents the pinnacle of automotive engineering.
+                    JewCars represents the pinnacle of automotive engineering.
                     Unmatched performance, timeless design, and ultimate luxury.
                 </p>
                 <div className="hero-actions">

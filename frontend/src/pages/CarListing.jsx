@@ -62,7 +62,7 @@ const CarListing = () => {
             <div className="container" style={{ paddingTop: '8rem', paddingBottom: '4rem' }}>
                 <div className="section-header">
                     <h1 className="section-title">Our <span className="text-gradient">Collection</span></h1>
-                    <p className="section-subtitle">Explore the full range of Titan high-performance vehicles.</p>
+                    <p className="section-subtitle">Explore the full range of JewCars high-performance vehicles.</p>
                 </div>
 
                 {/* Controls Section */}
